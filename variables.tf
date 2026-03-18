@@ -15,13 +15,6 @@ variable "tags" {
   type        = map(string)
   default     = {}
 }
-
-variable "environment" {
-  description = "Environment name used as a prefix for resources"
-  type        = string
-  default     = "dev"
-}
-
 ################################################################################
 # Load Balancer
 ################################################################################
